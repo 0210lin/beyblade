@@ -108,7 +108,8 @@
     "quetzalcoatlus": {"zh": "風神翼龍", "en": "Quetzalcoatlus", "aliases": ["風神翼龍", "BXG-41"], "type": "Balance", "spin": "R", "code": "BXG-41"},
     "grogu": {"zh": "古古", "en": "Grogu", "aliases": ["古古"], "type": "Defense", "spin": "R"},
     "bumblebee": {"zh": "大黃蜂", "en": "Bumblebee", "aliases": ["大黃蜂"], "type": "Defense", "spin": "R"},
-    "shockwave": {"zh": "震盪波", "en": "Shockwave", "aliases": ["震盪波"], "type": "Stamina", "spin": "R"}
+    "shockwave": {"zh": "震盪波", "en": "Shockwave", "aliases": ["震盪波"], "type": "Stamina", "spin": "R"},
+    "heaven_s_ring": {"zh": "天國日輪", "en": "Heaven's Ring", "aliases": ["天國日輪", "BX-50"], "type": "Defense", "spin": "R", "code": "BX-50", "weight": "37.39g"}
   },
   "bits": {
     "A": {"zh": "A 軸", "en": "Accel", "aliases": ["a", "accel"], "type": "Attack", "shape": "Flat", "weight": "3-", "height": "12.2mm"},
