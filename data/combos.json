@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-16T17:21:27Z",
+ "updated_at": "2026-12-12T05:15:32Z",
  "count": 108,
  "combos": [
   {
@@ -1864,90 +1864,90 @@
   }
  },
  "tier": {
-  "experts": 7,
+  "experts": 6,
   "blades": [
    {
     "name": "鮫鯊狂鱗",
     "tier": "X",
     "votes": 2,
-    "of": 7,
+    "of": 6,
     "href": "/parts/combos/UX-15"
    },
    {
     "name": "魔導神杖",
     "tier": "X",
     "votes": 2,
-    "of": 7,
+    "of": 6,
     "href": "/parts/combos/UX-03"
    },
    {
     "name": "隕星龍騎士",
     "tier": "X",
     "votes": 2,
-    "of": 7,
+    "of": 6,
     "href": "/parts/combos/UX-17"
    },
    {
     "name": "子彈獅鷲",
     "tier": "X",
     "votes": 2,
-    "of": 7,
+    "of": 6,
     "href": "/parts/combos/UX-19"
    },
    {
     "name": "天馬爆擊",
     "tier": "X",
     "votes": 2,
-    "of": 7,
+    "of": 6,
     "href": "/parts/combos/CX-07"
    },
    {
     "name": "空力天馬",
     "tier": "X",
     "votes": 1,
-    "of": 7,
+    "of": 6,
     "href": "/parts/combos/UX-00-bxh10"
    },
    {
     "name": "空力天馬",
     "tier": "X",
     "votes": 1,
-    "of": 7,
+    "of": 6,
     "href": "/parts/combos/UX-00-bxg24"
    },
    {
     "name": "蒼穹龍騎士",
     "tier": "SS",
     "votes": 2,
-    "of": 7,
+    "of": 6,
     "href": "/parts/combos/BX-34"
    },
    {
     "name": "時鐘幻象",
     "tier": "SS",
     "votes": 2,
-    "of": 7,
+    "of": 6,
     "href": "/parts/combos/UX-16"
    },
    {
     "name": "鳳凰飛翼",
     "tier": "SS",
     "votes": 2,
-    "of": 7,
+    "of": 6,
     "href": "/parts/combos/BX-23"
    },
    {
     "name": "蒼龍突擊",
     "tier": "SS",
     "votes": 2,
-    "of": 7,
+    "of": 6,
     "href": "/parts/combos/BX-49"
    },
    {
     "name": "古屍詛咒",
     "tier": "SS",
     "votes": 2,
-    "of": 7,
+    "of": 6,
     "href": "/parts/combos/UX-18"
    }
   ],
@@ -1956,84 +1956,84 @@
     "name": "9-60",
     "tier": "X",
     "votes": 3,
-    "of": 7,
+    "of": 6,
     "href": "/parts/ratchets#ratchet-9-60"
    },
    {
     "name": "7-60",
     "tier": "X",
     "votes": 3,
-    "of": 7,
+    "of": 6,
     "href": "/parts/ratchets#ratchet-7-60"
    },
    {
     "name": "1-60",
     "tier": "X",
     "votes": 3,
-    "of": 7,
+    "of": 6,
     "href": "/parts/ratchets#ratchet-1-60"
    },
    {
     "name": "1-50",
     "tier": "X",
     "votes": 3,
-    "of": 7,
+    "of": 6,
     "href": "/parts/ratchets#ratchet-1-50"
    },
    {
     "name": "1-70",
     "tier": "X",
     "votes": 3,
-    "of": 7,
+    "of": 6,
     "href": "/parts/ratchets#ratchet-1-70"
    },
    {
     "name": "3-60",
     "tier": "S",
     "votes": 3,
-    "of": 7,
+    "of": 6,
     "href": "/parts/ratchets#ratchet-3-60"
    },
    {
     "name": "9-70",
     "tier": "S",
     "votes": 3,
-    "of": 7,
+    "of": 6,
     "href": "/parts/ratchets#ratchet-9-70"
    },
    {
     "name": "5-60",
     "tier": "S",
     "votes": 3,
-    "of": 7,
+    "of": 6,
     "href": "/parts/ratchets#ratchet-5-60"
    },
    {
     "name": "6-60",
     "tier": "S",
     "votes": 3,
-    "of": 7,
+    "of": 6,
     "href": "/parts/ratchets#ratchet-6-60"
    },
    {
     "name": "4-50",
     "tier": "S",
     "votes": 3,
-    "of": 7,
+    "of": 6,
     "href": "/parts/ratchets#ratchet-4-50"
    },
    {
     "name": "7-70",
     "tier": "T1",
     "votes": 3,
-    "of": 7,
+    "of": 6,
     "href": "/parts/ratchets#ratchet-7-70"
    },
    {
     "name": "0-60",
     "tier": "S",
     "votes": 2,
-    "of": 7,
+    "of": 6,
     "href": "/parts/ratchets#ratchet-0-60"
    }
   ],
@@ -2041,96 +2041,96 @@
    {
     "name": "E",
     "tier": "T1",
-    "votes": 5,
-    "of": 7,
+    "votes": 4,
+    "of": 6,
     "href": "/parts/bits#bit-E"
    },
    {
     "name": "FB",
     "tier": "T1",
-    "votes": 5,
-    "of": 7,
+    "votes": 4,
+    "of": 6,
     "href": "/parts/bits#bit-FB"
    },
    {
     "name": "H",
     "tier": "T1",
-    "votes": 5,
-    "of": 7,
+    "votes": 4,
+    "of": 6,
     "href": "/parts/bits#bit-H"
    },
    {
     "name": "K",
     "tier": "T1",
-    "votes": 5,
-    "of": 7,
+    "votes": 4,
+    "of": 6,
     "href": "/parts/bits#bit-K"
    },
    {
     "name": "J",
     "tier": "T1",
-    "votes": 5,
-    "of": 7,
+    "votes": 4,
+    "of": 6,
     "href": "/parts/bits#bit-J"
    },
    {
     "name": "LO",
     "tier": "T1",
-    "votes": 5,
-    "of": 7,
+    "votes": 4,
+    "of": 6,
     "href": "/parts/bits#bit-LO"
    },
    {
     "name": "LR",
     "tier": "T1",
-    "votes": 5,
-    "of": 7,
+    "votes": 4,
+    "of": 6,
     "href": "/parts/bits#bit-LR"
    },
    {
     "name": "R",
     "tier": "T1",
-    "votes": 5,
-    "of": 7,
+    "votes": 4,
+    "of": 6,
     "href": "/parts/bits#bit-R"
    },
    {
     "name": "L",
     "tier": "T1",
-    "votes": 5,
-    "of": 7,
+    "votes": 4,
+    "of": 6,
     "href": "/parts/bits#bit-L"
    },
    {
     "name": "B",
     "tier": "X",
-    "votes": 5,
-    "of": 7,
+    "votes": 4,
+    "of": 6,
     "href": "/parts/bits#bit-B"
    },
    {
     "name": "Nr",
     "tier": "T1",
-    "votes": 3,
-    "of": 7,
+    "votes": 2,
+    "of": 6,
     "href": "/parts/bits#bit-Nr"
    },
    {
     "name": "O",
     "tier": "T2",
-    "votes": 5,
-    "of": 7,
+    "votes": 4,
+    "of": 6,
     "href": "/parts/bits#bit-O"
    }
   ],
   "updated": "2026/10"
  },
  "tier_pro": {
-  "title": "10月份T度排行",
+  "title": "12月份T度排行",
   "author": "維辰孔丘",
-  "updated": "2026年10月28日",
-  "views": 20400,
-  "source_url": "https://beybladehub.app/t/4Xuagf8J?t=db140774-4fbe-4df8-9897-fa4e7aae7c3d",
+  "updated": "2026年12月12日",
+  "views": 84,
+  "source_url": "https://beybladehub.app/t/cB59n7fA?t=fd9d4070-d2fd-40c6-aa00-b10dc951f39f",
   "rows": [
    {
     "tier": "T0",
