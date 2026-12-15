@@ -1,17 +1,47 @@
 {
  "title": "12月份T度排行",
  "source_url": "https://beybladehub.app/t/cB59n7fA?t=fd9d4070-d2fd-40c6-aa00-b10dc951f39f",
- "updated": "2026年12月12日",
+ "updated": "2026年12月14日",
  "author": "維辰孔丘",
- "views": 1007,
+ "views": 1455,
  "likes": 4,
- "remixes": 3,
+ "remixes": 6,
  "rows": [
   {
    "tier": "T0",
    "color": "#ff4444",
    "bg": "rgba(120,20,20,0.5)",
    "cards": [
+    {
+     "img": "https://img.beybladehub.app/blades-db/ShSc.webp",
+     "name": "鮫鯊狂鱗",
+     "label": "UX-15 鮫鯊狂鱗",
+     "code": "UX-15",
+     "weight": "37.69",
+     "chips": [
+      {
+       "kind": "ratchets",
+       "code": "3-60",
+       "img": "https://img.beybladehub.app/ratchets/3-60.webp"
+      },
+      {
+       "kind": "ratchets",
+       "code": "7-60",
+       "img": "https://img.beybladehub.app/ratchets/7-60.webp"
+      },
+      {
+       "kind": "ratchets",
+       "code": "1-60",
+       "img": "https://img.beybladehub.app/ratchets/1-60.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "R",
+       "img": "https://img.beybladehub.app/bits/R.webp"
+      }
+     ],
+     "note": ""
+    },
     {
      "img": "https://img.beybladehub.app/blades-db/WzRd.webp",
      "name": "魔導神杖",
@@ -50,24 +80,84 @@
        "img": "https://img.beybladehub.app/ratchets/3-60.webp"
       },
       {
-       "kind": "ratchets",
-       "code": "7-60",
-       "img": "https://img.beybladehub.app/ratchets/7-60.webp"
-      },
-      {
-       "kind": "bits",
-       "code": "J",
-       "img": "https://img.beybladehub.app/bits/J.webp"
-      },
-      {
        "kind": "bits",
        "code": "Nr",
        "img": "https://img.beybladehub.app/bits/Nr.webp"
       },
       {
+       "kind": "ratchets",
+       "code": "9-60",
+       "img": "https://img.beybladehub.app/ratchets/9-60.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "FB",
+       "img": "https://img.beybladehub.app/bits/FB.webp"
+      }
+     ],
+     "note": ""
+    },
+    {
+     "img": "https://img.beybladehub.app/blades-db/ShSc.webp",
+     "name": "鮫鯊狂鱗",
+     "label": "UX-15 鮫鯊狂鱗",
+     "code": "UX-15",
+     "weight": "37.69",
+     "chips": [
+      {
+       "kind": "ratchets",
+       "code": "1-60",
+       "img": "https://img.beybladehub.app/ratchets/1-60.webp"
+      },
+      {
+       "kind": "ratchets",
+       "code": "3-60",
+       "img": "https://img.beybladehub.app/ratchets/3-60.webp"
+      },
+      {
+       "kind": "ratchets",
+       "code": "9-60",
+       "img": "https://img.beybladehub.app/ratchets/9-60.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "J",
+       "img": "https://img.beybladehub.app/bits/J.webp"
+      }
+     ],
+     "note": ""
+    },
+    {
+     "img": "https://img.beybladehub.app/blades-db/GlVl.webp",
+     "name": "榮耀武神",
+     "label": "UX-20 榮耀武神",
+     "code": "UX-20",
+     "weight": "43.57",
+     "chips": [
+      {
+       "kind": "bits",
+       "code": "K",
+       "img": "https://img.beybladehub.app/bits/K.webp"
+      },
+      {
        "kind": "bits",
        "code": "R",
        "img": "https://img.beybladehub.app/bits/R.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "LR",
+       "img": "https://img.beybladehub.app/bits/LR.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "MT",
+       "img": "https://img.beybladehub.app/bits/MT.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "E",
+       "img": "https://img.beybladehub.app/bits/E.webp"
       }
      ],
      "note": ""
@@ -133,11 +223,6 @@
       },
       {
        "kind": "bits",
-       "code": "K",
-       "img": "https://img.beybladehub.app/bits/K.webp"
-      },
-      {
-       "kind": "bits",
        "code": "R",
        "img": "https://img.beybladehub.app/bits/R.webp"
       },
@@ -155,6 +240,11 @@
        "kind": "ratchets",
        "code": "7-60",
        "img": "https://img.beybladehub.app/ratchets/7-60.webp"
+      },
+      {
+       "kind": "ratchets",
+       "code": "1-50",
+       "img": "https://img.beybladehub.app/ratchets/1-50.webp"
       }
      ],
      "note": ""
@@ -168,18 +258,8 @@
      "chips": [
       {
        "kind": "bits",
-       "code": "K",
-       "img": "https://img.beybladehub.app/bits/K.webp"
-      },
-      {
-       "kind": "bits",
-       "code": "R",
-       "img": "https://img.beybladehub.app/bits/R.webp"
-      },
-      {
-       "kind": "bits",
-       "code": "LR",
-       "img": "https://img.beybladehub.app/bits/LR.webp"
+       "code": "B",
+       "img": "https://img.beybladehub.app/bits/B.webp"
       },
       {
        "kind": "bits",
@@ -188,13 +268,123 @@
       },
       {
        "kind": "bits",
-       "code": "B",
-       "img": "https://img.beybladehub.app/bits/B.webp"
+       "code": "GB",
+       "img": "https://img.beybladehub.app/bits/GB.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "MO",
+       "img": "https://img.beybladehub.app/bits/MO.webp"
       },
       {
        "kind": "bits",
        "code": "Nr",
        "img": "https://img.beybladehub.app/bits/Nr.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "UN",
+       "img": "https://img.beybladehub.app/bits/UN.webp"
+      }
+     ],
+     "note": ""
+    },
+    {
+     "img": "https://img.beybladehub.app/blades-cx/metal-Dl.webp",
+     "name": "極變",
+     "label": "CX-17 極變",
+     "code": "",
+     "weight": "",
+     "chips": [
+      {
+       "kind": "ratchets",
+       "code": "3-60",
+       "img": "https://img.beybladehub.app/ratchets/3-60.webp"
+      },
+      {
+       "kind": "ratchets",
+       "code": "9-60",
+       "img": "https://img.beybladehub.app/ratchets/9-60.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "MT",
+       "img": "https://img.beybladehub.app/bits/MT.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "K",
+       "img": "https://img.beybladehub.app/bits/K.webp"
+      }
+     ],
+     "note": ""
+    },
+    {
+     "img": "https://img.beybladehub.app/blades-cx/metal-Dl.webp",
+     "name": "極變",
+     "label": "CX-17 極變",
+     "code": "",
+     "weight": "",
+     "chips": [
+      {
+       "kind": "ratchets",
+       "code": "3-60",
+       "img": "https://img.beybladehub.app/ratchets/3-60.webp"
+      },
+      {
+       "kind": "ratchets",
+       "code": "9-60",
+       "img": "https://img.beybladehub.app/ratchets/9-60.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "MT",
+       "img": "https://img.beybladehub.app/bits/MT.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "K",
+       "img": "https://img.beybladehub.app/bits/K.webp"
+      }
+     ],
+     "note": ""
+    },
+    {
+     "img": "https://img.beybladehub.app/blades-db/SgSp-v2.webp",
+     "name": "凱旋極神",
+     "label": "BX-54 凱旋極神",
+     "code": "BX-54",
+     "weight": "",
+     "chips": [
+      {
+       "kind": "ratchets",
+       "code": "7-60",
+       "img": "https://img.beybladehub.app/ratchets/7-60.webp"
+      },
+      {
+       "kind": "ratchets",
+       "code": "3-60",
+       "img": "https://img.beybladehub.app/ratchets/3-60.webp"
+      },
+      {
+       "kind": "ratchets",
+       "code": "1-60",
+       "img": "https://img.beybladehub.app/ratchets/1-60.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "J",
+       "img": "https://img.beybladehub.app/bits/J.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "K",
+       "img": "https://img.beybladehub.app/bits/K.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "R",
+       "img": "https://img.beybladehub.app/bits/R.webp"
       }
      ],
      "note": ""
@@ -206,6 +396,106 @@
    "color": "#ff8c00",
    "bg": "rgba(100,50,0,0.5)",
    "cards": [
+    {
+     "img": "https://img.beybladehub.app/blades-cx/main-Bl.webp",
+     "name": "爆擊",
+     "label": "CX-07 爆擊",
+     "code": "",
+     "weight": "",
+     "chips": [
+      {
+       "kind": "ratchets",
+       "code": "9-60",
+       "img": "https://img.beybladehub.app/ratchets/9-60.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "H",
+       "img": "https://img.beybladehub.app/bits/H.webp"
+      },
+      {
+       "kind": "ratchets",
+       "code": "6-70",
+       "img": "https://img.beybladehub.app/ratchets/6-70.webp"
+      },
+      {
+       "kind": "ratchets",
+       "code": "7-70",
+       "img": "https://img.beybladehub.app/ratchets/7-70.webp"
+      },
+      {
+       "kind": "ratchets",
+       "code": "0-70",
+       "img": "https://img.beybladehub.app/ratchets/0-70.webp"
+      }
+     ],
+     "note": ""
+    },
+    {
+     "img": "https://img.beybladehub.app/blades-cx/metal-Fr.webp",
+     "name": "堡壘",
+     "label": "CX-14 堡壘",
+     "code": "",
+     "weight": "",
+     "chips": [
+      {
+       "kind": "ratchets",
+       "code": "6-70",
+       "img": "https://img.beybladehub.app/ratchets/6-70.webp"
+      },
+      {
+       "kind": "ratchets",
+       "code": "9-70",
+       "img": "https://img.beybladehub.app/ratchets/9-70.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "H",
+       "img": "https://img.beybladehub.app/bits/H.webp"
+      }
+     ],
+     "note": ""
+    },
+    {
+     "img": "https://img.beybladehub.app/blades-db/SgSp-v2.webp",
+     "name": "凱旋極神",
+     "label": "BX-54 凱旋極神",
+     "code": "BX-54",
+     "weight": "",
+     "chips": [
+      {
+       "kind": "ratchets",
+       "code": "1-60",
+       "img": "https://img.beybladehub.app/ratchets/1-60.webp"
+      },
+      {
+       "kind": "ratchets",
+       "code": "1-70",
+       "img": "https://img.beybladehub.app/ratchets/1-70.webp"
+      },
+      {
+       "kind": "ratchets",
+       "code": "7-60",
+       "img": "https://img.beybladehub.app/ratchets/7-60.webp"
+      },
+      {
+       "kind": "ratchets",
+       "code": "9-60",
+       "img": "https://img.beybladehub.app/ratchets/9-60.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "Nr",
+       "img": "https://img.beybladehub.app/bits/Nr.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "H",
+       "img": "https://img.beybladehub.app/bits/H.webp"
+      }
+     ],
+     "note": ""
+    },
     {
      "img": "https://img.beybladehub.app/blades-db/MtDg.webp",
      "name": "隕星龍騎士",
@@ -272,16 +562,21 @@
      "note": ""
     },
     {
-     "img": "https://img.beybladehub.app/blades-db/SgSp-v2.webp",
-     "name": "凱旋極神",
-     "label": "BX-54 凱旋極神",
-     "code": "BX-54",
+     "img": "https://img.beybladehub.app/blades-db/KnSh2.webp",
+     "name": "騎士重盾 2.0",
+     "label": "BX-53 騎士重盾 2.0",
+     "code": "BX-53",
      "weight": "",
      "chips": [
       {
        "kind": "ratchets",
-       "code": "7-60",
-       "img": "https://img.beybladehub.app/ratchets/7-60.webp"
+       "code": "1-60",
+       "img": "https://img.beybladehub.app/ratchets/1-60.webp"
+      },
+      {
+       "kind": "ratchets",
+       "code": "6-60",
+       "img": "https://img.beybladehub.app/ratchets/6-60.webp"
       },
       {
        "kind": "ratchets",
@@ -289,24 +584,94 @@
        "img": "https://img.beybladehub.app/ratchets/3-60.webp"
       },
       {
-       "kind": "ratchets",
-       "code": "1-60",
-       "img": "https://img.beybladehub.app/ratchets/1-60.webp"
+       "kind": "bits",
+       "code": "Nr",
+       "img": "https://img.beybladehub.app/bits/Nr.webp"
       },
       {
        "kind": "bits",
-       "code": "J",
-       "img": "https://img.beybladehub.app/bits/J.webp"
+       "code": "FB",
+       "img": "https://img.beybladehub.app/bits/FB.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "H",
+       "img": "https://img.beybladehub.app/bits/H.webp"
+      }
+     ],
+     "note": ""
+    },
+    {
+     "img": "https://img.beybladehub.app/blades-db/HlNt_official.webp",
+     "name": "惡魔幽冥",
+     "label": "UX-21 惡魔幽冥",
+     "code": "UX-21",
+     "weight": "42.57",
+     "chips": [
+      {
+       "kind": "bits",
+       "code": "R",
+       "img": "https://img.beybladehub.app/bits/R.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "FB",
+       "img": "https://img.beybladehub.app/bits/FB.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "Nr",
+       "img": "https://img.beybladehub.app/bits/Nr.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "L",
+       "img": "https://img.beybladehub.app/bits/L.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "LP",
+       "img": "https://img.beybladehub.app/bits/LP.webp"
       },
       {
        "kind": "bits",
        "code": "K",
        "img": "https://img.beybladehub.app/bits/K.webp"
+      }
+     ],
+     "note": ""
+    },
+    {
+     "img": "https://img.beybladehub.app/blades-db/VnLc-v2.webp",
+     "name": "消逝路西法",
+     "label": "UX-22 消逝路西法",
+     "code": "UX-22",
+     "weight": "",
+     "chips": [
+      {
+       "kind": "bits",
+       "code": "FB",
+       "img": "https://img.beybladehub.app/bits/FB.webp"
       },
       {
        "kind": "bits",
-       "code": "R",
-       "img": "https://img.beybladehub.app/bits/R.webp"
+       "code": "MO",
+       "img": "https://img.beybladehub.app/bits/MO.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "WB",
+       "img": "https://img.beybladehub.app/bits/WB.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "Y",
+       "img": "https://img.beybladehub.app/bits/Y.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "DB",
+       "img": "https://img.beybladehub.app/bits/DB.webp"
       }
      ],
      "note": ""
@@ -345,143 +710,8 @@
       },
       {
        "kind": "bits",
-       "code": "H",
-       "img": "https://img.beybladehub.app/bits/H.webp"
-      }
-     ],
-     "note": ""
-    },
-    {
-     "img": "https://img.beybladehub.app/blades-cx/metal-Fr.webp",
-     "name": "堡壘",
-     "label": "CX-14 堡壘",
-     "code": "",
-     "weight": "",
-     "chips": [
-      {
-       "kind": "ratchets",
-       "code": "6-70",
-       "img": "https://img.beybladehub.app/ratchets/6-70.webp"
-      },
-      {
-       "kind": "ratchets",
-       "code": "9-70",
-       "img": "https://img.beybladehub.app/ratchets/9-70.webp"
-      },
-      {
-       "kind": "bits",
-       "code": "H",
-       "img": "https://img.beybladehub.app/bits/H.webp"
-      }
-     ],
-     "note": ""
-    },
-    {
-     "img": "https://img.beybladehub.app/blades-cx/main-Bl.webp",
-     "name": "爆擊",
-     "label": "CX-07 爆擊",
-     "code": "",
-     "weight": "",
-     "chips": [
-      {
-       "kind": "ratchets",
-       "code": "9-60",
-       "img": "https://img.beybladehub.app/ratchets/9-60.webp"
-      },
-      {
-       "kind": "bits",
-       "code": "H",
-       "img": "https://img.beybladehub.app/bits/H.webp"
-      },
-      {
-       "kind": "ratchets",
-       "code": "6-70",
-       "img": "https://img.beybladehub.app/ratchets/6-70.webp"
-      },
-      {
-       "kind": "ratchets",
-       "code": "7-70",
-       "img": "https://img.beybladehub.app/ratchets/7-70.webp"
-      },
-      {
-       "kind": "ratchets",
-       "code": "0-70",
-       "img": "https://img.beybladehub.app/ratchets/0-70.webp"
-      }
-     ],
-     "note": ""
-    },
-    {
-     "img": "https://img.beybladehub.app/blades-db/HlNt_official.webp",
-     "name": "惡魔幽冥",
-     "label": "UX-21 惡魔幽冥",
-     "code": "UX-21",
-     "weight": "42.57",
-     "chips": [
-      {
-       "kind": "bits",
-       "code": "R",
-       "img": "https://img.beybladehub.app/bits/R.webp"
-      },
-      {
-       "kind": "bits",
-       "code": "U",
-       "img": "https://img.beybladehub.app/bits/U.webp"
-      },
-      {
-       "kind": "bits",
        "code": "FB",
        "img": "https://img.beybladehub.app/bits/FB.webp"
-      },
-      {
-       "kind": "bits",
-       "code": "Nr",
-       "img": "https://img.beybladehub.app/bits/Nr.webp"
-      },
-      {
-       "kind": "bits",
-       "code": "L",
-       "img": "https://img.beybladehub.app/bits/L.webp"
-      }
-     ],
-     "note": ""
-    },
-    {
-     "img": "https://img.beybladehub.app/blades-db/KnSh2.webp",
-     "name": "騎士重盾 2.0",
-     "label": "BX-53 騎士重盾 2.0",
-     "code": "BX-53",
-     "weight": "",
-     "chips": [
-      {
-       "kind": "ratchets",
-       "code": "1-60",
-       "img": "https://img.beybladehub.app/ratchets/1-60.webp"
-      },
-      {
-       "kind": "ratchets",
-       "code": "6-60",
-       "img": "https://img.beybladehub.app/ratchets/6-60.webp"
-      },
-      {
-       "kind": "ratchets",
-       "code": "3-60",
-       "img": "https://img.beybladehub.app/ratchets/3-60.webp"
-      },
-      {
-       "kind": "bits",
-       "code": "Nr",
-       "img": "https://img.beybladehub.app/bits/Nr.webp"
-      },
-      {
-       "kind": "bits",
-       "code": "FB",
-       "img": "https://img.beybladehub.app/bits/FB.webp"
-      },
-      {
-       "kind": "bits",
-       "code": "H",
-       "img": "https://img.beybladehub.app/bits/H.webp"
       }
      ],
      "note": ""
@@ -579,24 +809,14 @@
        "img": "https://img.beybladehub.app/ratchets/3-60.webp"
       },
       {
-       "kind": "bits",
-       "code": "LR",
-       "img": "https://img.beybladehub.app/bits/LR.webp"
-      },
-      {
        "kind": "ratchets",
-       "code": "1-60",
-       "img": "https://img.beybladehub.app/ratchets/1-60.webp"
+       "code": "9-60",
+       "img": "https://img.beybladehub.app/ratchets/9-60.webp"
       },
       {
        "kind": "bits",
-       "code": "K",
-       "img": "https://img.beybladehub.app/bits/K.webp"
-      },
-      {
-       "kind": "ratchets",
-       "code": "4-50",
-       "img": "https://img.beybladehub.app/ratchets/4-50.webp"
+       "code": "Nr",
+       "img": "https://img.beybladehub.app/bits/Nr.webp"
       }
      ],
      "note": ""
@@ -615,11 +835,6 @@
       },
       {
        "kind": "bits",
-       "code": "H",
-       "img": "https://img.beybladehub.app/bits/H.webp"
-      },
-      {
-       "kind": "bits",
        "code": "L",
        "img": "https://img.beybladehub.app/bits/L.webp"
       },
@@ -630,68 +845,18 @@
       },
       {
        "kind": "bits",
-       "code": "M",
-       "img": "https://img.beybladehub.app/bits/M.webp"
-      },
-      {
-       "kind": "bits",
        "code": "U",
        "img": "https://img.beybladehub.app/bits/U.webp"
-      }
-     ],
-     "note": ""
-    },
-    {
-     "img": "https://img.beybladehub.app/blades-cx/metal-Dl.webp",
-     "name": "極變",
-     "label": "CX-17 極變",
-     "code": "",
-     "weight": "",
-     "chips": [
-      {
-       "kind": "bits",
-       "code": "LR",
-       "img": "https://img.beybladehub.app/bits/LR.webp"
       },
       {
        "kind": "bits",
-       "code": "J",
-       "img": "https://img.beybladehub.app/bits/J.webp"
-      },
-      {
-       "kind": "ratchets",
-       "code": "7-60",
-       "img": "https://img.beybladehub.app/ratchets/7-60.webp"
-      }
-     ],
-     "note": ""
-    },
-    {
-     "img": "https://img.beybladehub.app/blades-cx/metal-Dl.webp",
-     "name": "極變",
-     "label": "CX-17 極變",
-     "code": "",
-     "weight": "",
-     "chips": [
-      {
-       "kind": "ratchets",
-       "code": "3-60",
-       "img": "https://img.beybladehub.app/ratchets/3-60.webp"
+       "code": "MT",
+       "img": "https://img.beybladehub.app/bits/MT.webp"
       },
       {
        "kind": "bits",
-       "code": "Nr",
-       "img": "https://img.beybladehub.app/bits/Nr.webp"
-      },
-      {
-       "kind": "bits",
-       "code": "H",
-       "img": "https://img.beybladehub.app/bits/H.webp"
-      },
-      {
-       "kind": "ratchets",
-       "code": "4-50",
-       "img": "https://img.beybladehub.app/ratchets/4-50.webp"
+       "code": "R",
+       "img": "https://img.beybladehub.app/bits/R.webp"
       }
      ],
      "note": ""
@@ -810,8 +975,8 @@
      "chips": [
       {
        "kind": "ratchets",
-       "code": "1-60",
-       "img": "https://img.beybladehub.app/ratchets/1-60.webp"
+       "code": "5-50",
+       "img": "https://img.beybladehub.app/ratchets/5-50.webp"
       },
       {
        "kind": "ratchets",
@@ -835,38 +1000,8 @@
       },
       {
        "kind": "bits",
-       "code": "Y",
-       "img": "https://img.beybladehub.app/bits/Y.webp"
-      }
-     ],
-     "note": ""
-    },
-    {
-     "img": "https://img.beybladehub.app/blades-db/ClMr.webp",
-     "name": "時鐘幻象",
-     "label": "UX-16 時鐘幻象",
-     "code": "UX-16",
-     "weight": "37.75",
-     "chips": [
-      {
-       "kind": "ratchets",
-       "code": "7-55",
-       "img": "https://img.beybladehub.app/ratchets/7-55.webp"
-      },
-      {
-       "kind": "ratchets",
-       "code": "4-55",
-       "img": "https://img.beybladehub.app/ratchets/4-55.webp"
-      },
-      {
-       "kind": "bits",
-       "code": "UN",
-       "img": "https://img.beybladehub.app/bits/UN.webp"
-      },
-      {
-       "kind": "bits",
-       "code": "LO",
-       "img": "https://img.beybladehub.app/bits/LO.webp"
+       "code": "L",
+       "img": "https://img.beybladehub.app/bits/L.webp"
       }
      ],
      "note": ""
@@ -1052,6 +1187,41 @@
      "note": ""
     },
     {
+     "img": "https://img.beybladehub.app/blades-db/ClMr.webp",
+     "name": "時鐘幻象",
+     "label": "UX-16 時鐘幻象",
+     "code": "UX-16",
+     "weight": "37.75",
+     "chips": [
+      {
+       "kind": "ratchets",
+       "code": "7-55",
+       "img": "https://img.beybladehub.app/ratchets/7-55.webp"
+      },
+      {
+       "kind": "ratchets",
+       "code": "4-55",
+       "img": "https://img.beybladehub.app/ratchets/4-55.webp"
+      },
+      {
+       "kind": "ratchets",
+       "code": "M-65",
+       "img": "https://img.beybladehub.app/ratchets/M-65.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "UN",
+       "img": "https://img.beybladehub.app/bits/UN.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "LO",
+       "img": "https://img.beybladehub.app/bits/LO.webp"
+      }
+     ],
+     "note": ""
+    },
+    {
      "img": "https://img.beybladehub.app/blades-db/LuDr.webp",
      "name": "輝耀龍騎士",
      "label": "BX-52 輝耀龍騎士",
@@ -1087,46 +1257,6 @@
        "kind": "bits",
        "code": "P",
        "img": "https://img.beybladehub.app/bits/P.webp"
-      }
-     ],
-     "note": ""
-    },
-    {
-     "img": "https://img.beybladehub.app/blades-db/DrSw2.webp",
-     "name": "蒼龍神劍 2.0",
-     "label": "BX-00 蒼龍神劍 2.0",
-     "code": "BX-00",
-     "weight": "37.42",
-     "chips": [
-      {
-       "kind": "ratchets",
-       "code": "1-60",
-       "img": "https://img.beybladehub.app/ratchets/1-60.webp"
-      },
-      {
-       "kind": "ratchets",
-       "code": "3-60",
-       "img": "https://img.beybladehub.app/ratchets/3-60.webp"
-      },
-      {
-       "kind": "bits",
-       "code": "LR",
-       "img": "https://img.beybladehub.app/bits/LR.webp"
-      },
-      {
-       "kind": "bits",
-       "code": "R",
-       "img": "https://img.beybladehub.app/bits/R.webp"
-      },
-      {
-       "kind": "bits",
-       "code": "K",
-       "img": "https://img.beybladehub.app/bits/K.webp"
-      },
-      {
-       "kind": "ratchets",
-       "code": "9-60",
-       "img": "https://img.beybladehub.app/ratchets/9-60.webp"
       }
      ],
      "note": ""
@@ -1559,6 +1689,46 @@
      "note": ""
     },
     {
+     "img": "https://img.beybladehub.app/blades-db/DrSw2.webp",
+     "name": "蒼龍神劍 2.0",
+     "label": "BX-00 蒼龍神劍 2.0",
+     "code": "BX-00",
+     "weight": "37.42",
+     "chips": [
+      {
+       "kind": "ratchets",
+       "code": "1-60",
+       "img": "https://img.beybladehub.app/ratchets/1-60.webp"
+      },
+      {
+       "kind": "ratchets",
+       "code": "3-60",
+       "img": "https://img.beybladehub.app/ratchets/3-60.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "LR",
+       "img": "https://img.beybladehub.app/bits/LR.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "R",
+       "img": "https://img.beybladehub.app/bits/R.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "K",
+       "img": "https://img.beybladehub.app/bits/K.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "Nr",
+       "img": "https://img.beybladehub.app/bits/Nr.webp"
+      }
+     ],
+     "note": ""
+    },
+    {
      "img": "https://img.beybladehub.app/blades-cx/main-Br.webp",
      "name": "勇氣",
      "label": "CX-01 勇氣",
@@ -1614,6 +1784,31 @@
      "note": ""
     },
     {
+     "img": "https://img.beybladehub.app/blades-cx/metal-Tr-v2.webp",
+     "name": "裂甲",
+     "label": "CX-19 裂甲",
+     "code": "",
+     "weight": "",
+     "chips": [
+      {
+       "kind": "ratchets",
+       "code": "3-60",
+       "img": "https://img.beybladehub.app/ratchets/3-60.webp"
+      },
+      {
+       "kind": "ratchets",
+       "code": "7-60",
+       "img": "https://img.beybladehub.app/ratchets/7-60.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "LR",
+       "img": "https://img.beybladehub.app/bits/LR.webp"
+      }
+     ],
+     "note": ""
+    },
+    {
      "img": "https://img.beybladehub.app/blades-db/WzAr.webp",
      "name": "魔導幻箭",
      "label": "BX-03 魔導幻箭",
@@ -1646,6 +1841,40 @@
        "img": "https://img.beybladehub.app/bits/T.webp"
       }
      ],
+     "note": ""
+    },
+    {
+     "img": "https://img.beybladehub.app/blades-cx/metal-Fc-v2.webp",
+     "name": "原力",
+     "label": "CX-20 原力",
+     "code": "",
+     "weight": "",
+     "chips": [
+      {
+       "kind": "ratchets",
+       "code": "3-60",
+       "img": "https://img.beybladehub.app/ratchets/3-60.webp"
+      },
+      {
+       "kind": "ratchets",
+       "code": "7-60",
+       "img": "https://img.beybladehub.app/ratchets/7-60.webp"
+      },
+      {
+       "kind": "bits",
+       "code": "J",
+       "img": "https://img.beybladehub.app/bits/J.webp"
+      }
+     ],
+     "note": ""
+    },
+    {
+     "img": "https://img.beybladehub.app/blades-db/BsBr-v2.webp",
+     "name": "野牛豪勇",
+     "label": "UX-00 野牛豪勇",
+     "code": "UX-00",
+     "weight": "41",
+     "chips": [],
      "note": ""
     },
     {
@@ -2048,6 +2277,15 @@
      "note": ""
     },
     {
+     "img": "https://img.beybladehub.app/blades-db/HrSh.webp",
+     "name": "荷魯斯碎擊",
+     "label": "BX-55 荷魯斯碎擊",
+     "code": "BX-55",
+     "weight": "",
+     "chips": [],
+     "note": ""
+    },
+    {
      "img": "https://img.beybladehub.app/blades-db/LnCr.webp",
      "name": "雄獅巔峰",
      "label": "UX-06 雄獅巔峰",
@@ -2253,6 +2491,15 @@
      "note": ""
     },
     {
+     "img": "https://img.beybladehub.app/blades-cx/main-Wg.webp",
+     "name": "里格爾",
+     "label": "CX-00 里格爾",
+     "code": "",
+     "weight": "",
+     "chips": [],
+     "note": ""
+    },
+    {
      "img": "https://img.beybladehub.app/blades-cx/main-Fr.webp",
      "name": "閃焰",
      "label": "CX-12 閃焰",
@@ -2395,6 +2642,15 @@
        "img": "https://img.beybladehub.app/bits/R.webp"
       }
      ],
+     "note": ""
+    },
+    {
+     "img": "https://img.beybladehub.app/blades-cx/main-An.webp",
+     "name": "鹿角",
+     "label": "CX-00 鹿角",
+     "code": "",
+     "weight": "",
+     "chips": [],
      "note": ""
     },
     {
@@ -2713,6 +2969,15 @@
      "note": ""
     },
     {
+     "img": "https://img.beybladehub.app/blades-cx/main-Ft.webp",
+     "name": "要塞",
+     "label": "CX-00 要塞",
+     "code": "",
+     "weight": "",
+     "chips": [],
+     "note": ""
+    },
+    {
      "img": "https://img.beybladehub.app/blades-db/Than.webp",
      "name": "薩諾斯",
      "label": "BXG-29",
@@ -2860,6 +3125,15 @@
      "label": "BX-27 幻神護甲",
      "code": "BX-27",
      "weight": "32.6",
+     "chips": [],
+     "note": ""
+    },
+    {
+     "img": "https://img.beybladehub.app/blades-db/TrSp.webp",
+     "name": "三角龍刺",
+     "label": "三角龍刺",
+     "code": "",
+     "weight": "29.8",
      "chips": [],
      "note": ""
     },
