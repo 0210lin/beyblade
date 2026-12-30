@@ -1,28 +1,5 @@
 {
- "updated_at": "2026-12-30",
+ "updated_at": "2026-12-31",
  "note": "只收雙北（台北市、新北市）。店家例行賽取自 beybladehub.app/events；FB 賽事取自社團貼文與海報，皆非官方資料，實際以主辦公告為準。",
- "events": [
-  {
-   "date": "2026-12-30",
-   "name": "中興巔峰對決",
-   "venue": "中興巔峰對決",
-   "address": "台北市中正區中華路二段305巷9號",
-   "city": "台北市",
-   "district": "中正區",
-   "time": "19:30",
-   "checkin": "",
-   "fee": "",
-   "cap": 48,
-   "divisions": [
-    "公開組"
-   ],
-   "reg": "私人賽事，先聯絡主辦",
-   "link": "",
-   "note": "",
-   "kind": "store",
-   "source": "beybladehub.app/events",
-   "source_url": "https://beybladehub.app/events",
-   "map": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E8%88%88%E5%B7%94%E5%B3%B0%E5%B0%8D%E6%B1%BA%20%E5%8F%B0%E5%8C%97%E5%B8%82%E4%B8%AD%E6%AD%A3%E5%8D%80%E4%B8%AD%E8%8F%AF%E8%B7%AF%E4%BA%8C%E6%AE%B5305%E5%B7%B79%E8%99%9F"
-  }
- ]
+ "events": []
 }
